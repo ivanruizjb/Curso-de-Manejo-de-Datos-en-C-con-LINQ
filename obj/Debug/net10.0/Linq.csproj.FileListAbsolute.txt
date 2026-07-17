@@ -1,0 +1,30 @@
+C:\Users\Usuario\Desktop\Aprendiendoo\Linq\bin\Debug\net10.0\Linq.exe
+C:\Users\Usuario\Desktop\Aprendiendoo\Linq\bin\Debug\net10.0\Linq.deps.json
+C:\Users\Usuario\Desktop\Aprendiendoo\Linq\bin\Debug\net10.0\Linq.runtimeconfig.json
+C:\Users\Usuario\Desktop\Aprendiendoo\Linq\bin\Debug\net10.0\Linq.dll
+C:\Users\Usuario\Desktop\Aprendiendoo\Linq\bin\Debug\net10.0\Linq.pdb
+C:\Users\Usuario\Desktop\Aprendiendoo\Linq\obj\Debug\net10.0\Linq.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Desktop\Aprendiendoo\Linq\obj\Debug\net10.0\Linq.AssemblyInfoInputs.cache
+C:\Users\Usuario\Desktop\Aprendiendoo\Linq\obj\Debug\net10.0\Linq.AssemblyInfo.cs
+C:\Users\Usuario\Desktop\Aprendiendoo\Linq\obj\Debug\net10.0\Linq.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Desktop\Aprendiendoo\Linq\obj\Debug\net10.0\Linq.sourcelink.json
+C:\Users\Usuario\Desktop\Aprendiendoo\Linq\obj\Debug\net10.0\Linq.dll
+C:\Users\Usuario\Desktop\Aprendiendoo\Linq\obj\Debug\net10.0\refint\Linq.dll
+C:\Users\Usuario\Desktop\Aprendiendoo\Linq\obj\Debug\net10.0\Linq.pdb
+C:\Users\Usuario\Desktop\Aprendiendoo\Linq\obj\Debug\net10.0\Linq.genruntimeconfig.cache
+C:\Users\Usuario\Desktop\Aprendiendoo\Linq\obj\Debug\net10.0\ref\Linq.dll
+C:\Users\Usuario\Desktop\Aprendiendoo\Cursos Back\CursodeManejodeDatosenC#conLINQ\Linq\bin\Debug\net10.0\Linq.exe
+C:\Users\Usuario\Desktop\Aprendiendoo\Cursos Back\CursodeManejodeDatosenC#conLINQ\Linq\bin\Debug\net10.0\Linq.deps.json
+C:\Users\Usuario\Desktop\Aprendiendoo\Cursos Back\CursodeManejodeDatosenC#conLINQ\Linq\bin\Debug\net10.0\Linq.runtimeconfig.json
+C:\Users\Usuario\Desktop\Aprendiendoo\Cursos Back\CursodeManejodeDatosenC#conLINQ\Linq\bin\Debug\net10.0\Linq.dll
+C:\Users\Usuario\Desktop\Aprendiendoo\Cursos Back\CursodeManejodeDatosenC#conLINQ\Linq\bin\Debug\net10.0\Linq.pdb
+C:\Users\Usuario\Desktop\Aprendiendoo\Cursos Back\CursodeManejodeDatosenC#conLINQ\Linq\obj\Debug\net10.0\Linq.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Desktop\Aprendiendoo\Cursos Back\CursodeManejodeDatosenC#conLINQ\Linq\obj\Debug\net10.0\Linq.AssemblyInfoInputs.cache
+C:\Users\Usuario\Desktop\Aprendiendoo\Cursos Back\CursodeManejodeDatosenC#conLINQ\Linq\obj\Debug\net10.0\Linq.AssemblyInfo.cs
+C:\Users\Usuario\Desktop\Aprendiendoo\Cursos Back\CursodeManejodeDatosenC#conLINQ\Linq\obj\Debug\net10.0\Linq.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Desktop\Aprendiendoo\Cursos Back\CursodeManejodeDatosenC#conLINQ\Linq\obj\Debug\net10.0\Linq.sourcelink.json
+C:\Users\Usuario\Desktop\Aprendiendoo\Cursos Back\CursodeManejodeDatosenC#conLINQ\Linq\obj\Debug\net10.0\Linq.dll
+C:\Users\Usuario\Desktop\Aprendiendoo\Cursos Back\CursodeManejodeDatosenC#conLINQ\Linq\obj\Debug\net10.0\refint\Linq.dll
+C:\Users\Usuario\Desktop\Aprendiendoo\Cursos Back\CursodeManejodeDatosenC#conLINQ\Linq\obj\Debug\net10.0\Linq.pdb
+C:\Users\Usuario\Desktop\Aprendiendoo\Cursos Back\CursodeManejodeDatosenC#conLINQ\Linq\obj\Debug\net10.0\Linq.genruntimeconfig.cache
+C:\Users\Usuario\Desktop\Aprendiendoo\Cursos Back\CursodeManejodeDatosenC#conLINQ\Linq\obj\Debug\net10.0\ref\Linq.dll
